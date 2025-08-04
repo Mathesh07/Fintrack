@@ -1,0 +1,6 @@
+fastapi
+uvicorn # ASGI server for FastAPI
+motor # MongoDB driver
+python-jose[cryptography] # JWT handling
+passlib[bcrypt] # Password hashing
+python-dotenv # Environment variable management
